@@ -1,0 +1,101 @@
+weights:
+  liquidity: 0.3
+  fiscal: 0.2
+  growth: 0.15
+  inflation: 0.1
+  credit: 0.15
+  secular: 0.1
+regimes:
+  melt_up_min: 1.0
+  goldilocks_min: -0.5
+  risk_trigger:
+    hy_oas_bps: 600
+    credit_z: 1.0
+allocation:
+  Melt-Up:
+    us_equities: 0.45
+    exus_equities: 0.1
+    ust_long: 0.02
+    tips: 0.03
+    gold: 0.05
+    energy_commods: 0.05
+    crypto: 0.15
+    tbills_cash: 0.15
+  Goldilocks:
+    us_equities: 0.4
+    exus_equities: 0.08
+    ust_long: 0.08
+    tips: 0.03
+    gold: 0.05
+    energy_commods: 0.03
+    crypto: 0.08
+    tbills_cash: 0.25
+  Stagflation Pinch:
+    us_equities: 0.25
+    exus_equities: 0.08
+    ust_long: 0.05
+    tips: 0.1
+    gold: 0.12
+    energy_commods: 0.1
+    crypto: 0.05
+    tbills_cash: 0.25
+  Risk-Off:
+    us_equities: 0.15
+    exus_equities: 0.05
+    ust_long: 0.25
+    tips: 0.05
+    gold: 0.12
+    energy_commods: 0.03
+    crypto: 0.0
+    tbills_cash: 0.35
+equity_universe:
+  ai_compute:
+  - NVDA
+  - AVGO
+  - ANET
+  - MU
+  - ASML
+  - AMAT
+  - LRCX
+  - KLAC
+  power_grid:
+  - PWR
+  - ETN
+  - NEE
+  - SRE
+  dc_reits:
+  - EQIX
+  - DLR
+  ai_software:
+  - MSFT
+  - GOOGL
+  - META
+  - CRM
+  gold_miners:
+  - AEM
+  - NEM
+  - FNV
+  - WPM
+  energy:
+  - XOM
+  - CVX
+  - SLB
+equity_factors:
+  quality: 0.35
+  revisions: 0.25
+  margin_stability: 0.2
+  capex_to_sales_uptrend: 0.2
+fred:
+  api_key_env: FRED_API_KEY
+  start: '2015-01-01'
+  series:
+    walcl: WALCL
+    rrp: RRPONTSYD
+    tga: WTREGEN
+    hy_oas: BAMLH0A0HYM2
+    ism_new_orders: NAPMNOI
+    ism_inventories: NAPMII
+    breakevens_5y: T5YIE
+    gfdebtn: GFDEBTN
+    gdp_nom: GDP
+    gs10: GS10

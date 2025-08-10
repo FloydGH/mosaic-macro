@@ -1,0 +1,8 @@
+pandas>=2.0
+numpy>=1.24
+typer>=0.9
+rich>=13.0
+pyyaml>=6.0
+scipy>=1.10
+fredapi>=0.5
+pandas-datareader>=0.10

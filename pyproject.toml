@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mosaic-macro"
+version = "0.1.0"
+requires-python = ">=3.10"
+description = "Mosaic Macro framework and CLI"
+readme = "README.md"
+authors = [{name="You", email="you@example.com"}]
+dependencies = [
+  "pandas>=2.0",
+  "numpy>=1.24",
+  "typer>=0.9",
+  "rich>=13.0",
+  "pyyaml>=6.0",
+  "scipy>=1.10",
+  "fredapi>=0.5",
+  "pandas-datareader>=0.10"
+]
+
+[project.scripts]
+mosaic = "mosaic_macro.cli:app"
